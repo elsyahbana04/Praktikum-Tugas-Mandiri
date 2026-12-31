@@ -4,9 +4,9 @@ Repository ini berisi dokumentasi hasil Praktikum dan Tugas Mandiri mata kuliah 
 
 ## Identitas Pembuat
 
-- **Nama:** Kelvin Sutirta Wanderer
-- **NIM:** 0110223136
-- **Program Studi:** Sistem Informasi
+- **Nama:** Elsya Izzati Syahbana 
+- **NIM:** 0110223095
+- **Program Studi:** Teknik Informatika
 
 ## Daftar Project
 
@@ -54,5 +54,5 @@ Fitur:
 
 ---
 
-**Dibuat oleh Kelvin Sutirta Wanderer**  
-Program Studi Sistem Informasi
+**Dibuat oleh Elsya Izzati Syahbana **  
+Program Studi Teknik Informatika
